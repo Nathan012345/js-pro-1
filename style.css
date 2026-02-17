@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background: rgb(104, 43, 43);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.box {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 2rem;
+    border-radius: 2rem;
+    box-shadow: 0 10px 20px black;
+}
+
+h1 {
+    color:purple;
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+}
+
+.row {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+#inp {
+    flex: 1;
+    padding: 0.8rem 1.2rem;
+    border: none;
+    background: blanchedalmond;
+    border-radius: 3rem;
+    font-size: 1rem;
+    outline: none;
+}
+
+#inp:focus {
+    background: brown;
+    box-shadow: 0 0 0 2pxpu;
+}
+
+#add {
+    background: cyan;
+    color: white;
+    border: none;
+    padding: 0 1.5rem;
+    border-radius: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#add:hover {
+    background: cyan;
+}
+
+#list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    margin-bottom: 1rem;
+}
+
+.item {
+    background: yellow;
+    padding: 0.5rem 0.5rem 0.5rem 1.2rem;
+    border-radius: 3rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 1px solid darkblue;
+}
+
+.item span {
+    flex: 1;
+    color: darkblue;
+    font-size: 1.1rem;
+}
+
+.item.done span {
+    text-decoration: line-through;
+    color: indianred;
+}
+
+.item button {
+    background: none;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: #2b5569;
+}
+
+.item button:hover {
+    background: #d5e4f0;
+}
+
+#empty {
+    text-align: center;
+    color: #77909c;
+    padding: 1.5rem;
+    background: #eff7fc;
+    border-radius: 3rem;
+    border: 1px dashed #777f83;
+    display: none;
+}
